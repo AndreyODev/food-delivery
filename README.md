@@ -1,6 +1,6 @@
 # Food Delivery
 
-Landing page estática de um serviço fictício de entrega de comida ("Future of Food Delivery"), feita com HTML, CSS e um pouco de JavaScript como exercício de layout.
+Landing page estática de um serviço de entrega de comida ("Future of Food Delivery", título principal da página), feita com HTML, CSS e um pouco de JavaScript como exercício de layout.
 
 ## O que a página contém
 
